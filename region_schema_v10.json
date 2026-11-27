@@ -8597,6 +8597,14 @@
                   "algebraic_type": {
                     "Bool": []
                   }
+                },
+                {
+                  "name": {
+                    "some": "destroy_multiplier"
+                  },
+                  "algebraic_type": {
+                    "F32": []
+                  }
                 }
               ]
             }
@@ -54224,6 +54232,10 @@
             {
               "col_id": 16,
               "value": "00"
+            },
+            {
+              "col_id": 17,
+              "value": "0000803f"
             }
           ],
           "is_event": false
@@ -58854,6 +58866,10 @@
             {
               "col_id": 16,
               "value": "00"
+            },
+            {
+              "col_id": 17,
+              "value": "0000803f"
             }
           ],
           "is_event": false
@@ -83527,6 +83543,40 @@
           }
         },
         {
+          "source_name": "admin_resources_delete_in_dimension_very_slow",
+          "params": {
+            "elements": [
+              {
+                "name": {
+                  "some": "resource_id"
+                },
+                "algebraic_type": {
+                  "I32": []
+                }
+              },
+              {
+                "name": {
+                  "some": "dimension_id"
+                },
+                "algebraic_type": {
+                  "U32": []
+                }
+              }
+            ]
+          },
+          "visibility": {
+            "ClientCallable": []
+          },
+          "ok_return_type": {
+            "Product": {
+              "elements": []
+            }
+          },
+          "err_return_type": {
+            "String": []
+          }
+        },
+        {
           "source_name": "admin_resources_delete_percentage",
           "params": {
             "elements": [
@@ -107261,6 +107311,12 @@
             "Function": {
               "source_name": "admin_resource_force_regen",
               "canonical_name": "admin_resource_force_regen"
+            }
+          },
+          {
+            "Function": {
+              "source_name": "admin_resources_delete_in_dimension_very_slow",
+              "canonical_name": "admin_resources_delete_in_dimension_very_slow"
             }
           },
           {

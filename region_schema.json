@@ -8595,6 +8595,14 @@
               "algebraic_type": {
                 "Bool": []
               }
+            },
+            {
+              "name": {
+                "some": "destroy_multiplier"
+              },
+              "algebraic_type": {
+                "F32": []
+              }
             }
           ]
         }
@@ -76791,6 +76799,32 @@
       }
     },
     {
+      "name": "admin_resources_delete_in_dimension_very_slow",
+      "params": {
+        "elements": [
+          {
+            "name": {
+              "some": "resource_id"
+            },
+            "algebraic_type": {
+              "I32": []
+            }
+          },
+          {
+            "name": {
+              "some": "dimension_id"
+            },
+            "algebraic_type": {
+              "U32": []
+            }
+          }
+        ]
+      },
+      "lifecycle": {
+        "none": []
+      }
+    },
+    {
       "name": "admin_resources_delete_percentage",
       "params": {
         "elements": [
@@ -96949,6 +96983,13 @@
     },
     {
       "ColumnDefaultValue": {
+        "table": "staged_claim_tech_desc",
+        "col_id": 17,
+        "value": "0000803f"
+      }
+    },
+    {
+      "ColumnDefaultValue": {
         "table": "deployable_appearance_override_desc",
         "col_id": 5,
         "value": "01"
@@ -97211,6 +97252,13 @@
         "table": "claim_tech_desc",
         "col_id": 16,
         "value": "00"
+      }
+    },
+    {
+      "ColumnDefaultValue": {
+        "table": "claim_tech_desc",
+        "col_id": 17,
+        "value": "0000803f"
       }
     },
     {
