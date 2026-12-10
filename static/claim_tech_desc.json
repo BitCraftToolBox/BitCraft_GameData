@@ -4690,6 +4690,41 @@
     "destroy_multiplier": 1.0
   },
   {
+    "id": 2109433903,
+    "name": "Irrigation",
+    "description": "Allows your settlement to build Farming Sprinklers.",
+    "tier": 4,
+    "tech_type": "IrrigationTech",
+    "supplies_cost": 500,
+    "research_time": 0,
+    "requirements": [
+      43715291
+    ],
+    "input": [
+      {
+        "item_id": 828972621,
+        "quantity": 500,
+        "item_type": "Item",
+        "durability": 0
+      },
+      {
+        "item_id": 2109433901,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "members": 0,
+    "area": 0,
+    "supplies": 0,
+    "xp_to_mint_hex_coin": 0,
+    "unlocks_techs": [],
+    "cannot_be_researched": false,
+    "blocking_claim_techs": [],
+    "not_shown_in_ui": false,
+    "destroy_multiplier": 1.0
+  },
+  {
     "id": 2111626185,
     "name": "Town Marketplace",
     "description": "Allows your town to build a Town Marketplace. This Marketplace connects to all Marketplaces in the region, including ones in Neutral Towns",

@@ -3120,6 +3120,52 @@
     "recommended_priority": 0
   },
   {
+    "id": 1170458660,
+    "name": "Hibernation",
+    "is_hint": false,
+    "stages": [
+      119305922,
+      308401362,
+      749680852,
+      1481014621,
+      2013213170,
+      882787955,
+      606592623,
+      849637379
+    ],
+    "requirements": [
+      {
+        "QuestChain_": 2064652704
+      },
+      {
+        "Level_": {
+          "skill_id": 17,
+          "level": 38
+        }
+      }
+    ],
+    "rewards": [
+      {
+        "ItemStack_": {
+          "item_id": 1979455564,
+          "quantity": 1,
+          "item_type": "Item",
+          "durability": 0
+        }
+      },
+      {
+        "Experience_": {
+          "skill_id": 17,
+          "quantity": 800.0
+        }
+      }
+    ],
+    "implicit_rewards": [],
+    "unstartable": false,
+    "is_secret": false,
+    "recommended_priority": 0
+  },
+  {
     "id": 1207742201,
     "name": "A Shop of Your Own",
     "is_hint": false,
@@ -3133,7 +3179,7 @@
       {
         "Level_": {
           "skill_id": 19,
-          "level": 10
+          "level": 1
         }
       },
       {
@@ -4337,6 +4383,52 @@
     "recommended_priority": 0
   },
   {
+    "id": 1605800998,
+    "name": "Heimlich's Harvest",
+    "is_hint": false,
+    "stages": [
+      1878442785,
+      1865198744,
+      1100978752,
+      1513377083,
+      685623264,
+      1811696391,
+      886430260,
+      1616729327
+    ],
+    "requirements": [
+      {
+        "QuestChain_": 557763216
+      },
+      {
+        "Level_": {
+          "skill_id": 11,
+          "level": 10
+        }
+      }
+    ],
+    "rewards": [
+      {
+        "Experience_": {
+          "skill_id": 11,
+          "quantity": 1500.0
+        }
+      },
+      {
+        "ItemStack_": {
+          "item_id": 1046065008,
+          "quantity": 1,
+          "item_type": "Item",
+          "durability": 0
+        }
+      }
+    ],
+    "implicit_rewards": [],
+    "unstartable": false,
+    "is_secret": false,
+    "recommended_priority": 0
+  },
+  {
     "id": 1619095603,
     "name": "A Helping Hand (IV)",
     "is_hint": false,
@@ -4730,6 +4822,54 @@
       {
         "ItemStack_": {
           "item_id": 1756609302,
+          "quantity": 1,
+          "item_type": "Item",
+          "durability": 0
+        }
+      }
+    ],
+    "implicit_rewards": [],
+    "unstartable": false,
+    "is_secret": false,
+    "recommended_priority": 0
+  },
+  {
+    "id": 1807447173,
+    "name": "Traderunner",
+    "is_hint": false,
+    "stages": [
+      1606411443,
+      1946258674,
+      746784253,
+      1313800914,
+      1916812215,
+      775969804,
+      654379376,
+      1772419880,
+      644979894,
+      448412850
+    ],
+    "requirements": [
+      {
+        "Level_": {
+          "skill_id": 19,
+          "level": 2
+        }
+      },
+      {
+        "QuestChain_": 1207742201
+      }
+    ],
+    "rewards": [
+      {
+        "Experience_": {
+          "skill_id": 19,
+          "quantity": 1000.0
+        }
+      },
+      {
+        "ItemStack_": {
+          "item_id": 1551729003,
           "quantity": 1,
           "item_type": "Item",
           "durability": 0

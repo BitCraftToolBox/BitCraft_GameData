@@ -117359,6 +117359,81 @@
     "self_buffs": []
   },
   {
+    "id": 362696022,
+    "name": "Craft {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 0.75,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 937867074,
+      "tier": 1
+    },
+    "level_requirements": [
+      {
+        "skill_id": 15,
+        "level": 1
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 14,
+        "level": 1,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 1823420883,
+        "quantity": 5,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 2050001,
+        "quantity": 2,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 1763990547,
+        "quantity": 1,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 15,
+        "quantity": 1.4
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 1230920653,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 65,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 538,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": false,
+    "self_buffs": []
+  },
+  {
     "id": 362756557,
     "name": "Cook {0}",
     "time_requirement": 1.6,
@@ -121455,6 +121530,67 @@
     "allow_use_hands": false,
     "is_passive": false,
     "show_in_progression": false,
+    "self_buffs": []
+  },
+  {
+    "id": 381154191,
+    "name": "Saw {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 0.75,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 20,
+      "tier": 2
+    },
+    "level_requirements": [
+      {
+        "skill_id": 3,
+        "level": 25
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 2,
+        "level": 2,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 1925415440,
+        "quantity": 50,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 3,
+        "quantity": 1.6
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 518059970,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 50,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 157,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": true,
     "self_buffs": []
   },
   {
@@ -126644,6 +126780,81 @@
     "actions_required": 10,
     "tool_mesh_index": 0,
     "recipe_performance_id": 1,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": false,
+    "self_buffs": []
+  },
+  {
+    "id": 403157289,
+    "name": "Craft {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 0.75,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 937867074,
+      "tier": 1
+    },
+    "level_requirements": [
+      {
+        "skill_id": 15,
+        "level": 1
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 14,
+        "level": 1,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 1823420883,
+        "quantity": 5,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 2050001,
+        "quantity": 2,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 1763990547,
+        "quantity": 1,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 15,
+        "quantity": 1.4
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 1443354395,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 65,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 538,
     "required_knowledges": [],
     "blocking_knowledges": [],
     "hide_without_required_knowledge": false,
@@ -141160,6 +141371,81 @@
     "actions_required": 10,
     "tool_mesh_index": 0,
     "recipe_performance_id": 1,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": false,
+    "self_buffs": []
+  },
+  {
+    "id": 464573550,
+    "name": "Craft {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 0.75,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 937867074,
+      "tier": 1
+    },
+    "level_requirements": [
+      {
+        "skill_id": 15,
+        "level": 1
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 14,
+        "level": 1,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 1823420883,
+        "quantity": 5,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 2050001,
+        "quantity": 2,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 1763990547,
+        "quantity": 1,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 15,
+        "quantity": 1.4
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 1428861246,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 65,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 538,
     "required_knowledges": [],
     "blocking_knowledges": [],
     "hide_without_required_knowledge": false,
@@ -261529,6 +261815,81 @@
     "self_buffs": []
   },
   {
+    "id": 1000774782,
+    "name": "Craft {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 0.75,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 937867074,
+      "tier": 1
+    },
+    "level_requirements": [
+      {
+        "skill_id": 15,
+        "level": 1
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 14,
+        "level": 1,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 1823420883,
+        "quantity": 5,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 2050001,
+        "quantity": 2,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 1763990547,
+        "quantity": 1,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 15,
+        "quantity": 1.4
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 853471401,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 65,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 538,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": false,
+    "self_buffs": []
+  },
+  {
     "id": 1000835129,
     "name": "Cook {0}",
     "time_requirement": 1.6,
@@ -293619,6 +293980,81 @@
     "self_buffs": []
   },
   {
+    "id": 1148286490,
+    "name": "Craft {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 0.75,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 937867074,
+      "tier": 1
+    },
+    "level_requirements": [
+      {
+        "skill_id": 15,
+        "level": 1
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 14,
+        "level": 1,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 1823420883,
+        "quantity": 5,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 2050001,
+        "quantity": 2,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 1763990547,
+        "quantity": 1,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 15,
+        "quantity": 1.4
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 549961239,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 65,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 538,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": false,
+    "self_buffs": []
+  },
+  {
     "id": 1149022240,
     "name": "Recraft {1}",
     "time_requirement": 1.6,
@@ -307832,6 +308268,67 @@
     "self_buffs": []
   },
   {
+    "id": 1202513010,
+    "name": "Saw {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 0.75,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 20,
+      "tier": 2
+    },
+    "level_requirements": [
+      {
+        "skill_id": 3,
+        "level": 25
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 2,
+        "level": 2,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 1925415440,
+        "quantity": 50,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 3,
+        "quantity": 1.6
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 853760940,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 50,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 157,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": true,
+    "self_buffs": []
+  },
+  {
     "id": 1202559730,
     "name": "Recraft {1}",
     "time_requirement": 1.6,
@@ -319404,6 +319901,81 @@
     "actions_required": 1255,
     "tool_mesh_index": 0,
     "recipe_performance_id": 18,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": false,
+    "self_buffs": []
+  },
+  {
+    "id": 1257137959,
+    "name": "Craft {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 0.75,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 937867074,
+      "tier": 1
+    },
+    "level_requirements": [
+      {
+        "skill_id": 15,
+        "level": 1
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 14,
+        "level": 1,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 1823420883,
+        "quantity": 5,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 2050001,
+        "quantity": 2,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 1763990547,
+        "quantity": 1,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 15,
+        "quantity": 1.4
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 1798110811,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 65,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 538,
     "required_knowledges": [],
     "blocking_knowledges": [],
     "hide_without_required_knowledge": false,
@@ -406329,6 +406901,81 @@
     "self_buffs": []
   },
   {
+    "id": 1640338205,
+    "name": "Craft {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 0.75,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 937867074,
+      "tier": 1
+    },
+    "level_requirements": [
+      {
+        "skill_id": 15,
+        "level": 1
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 14,
+        "level": 1,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 1823420883,
+        "quantity": 5,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 2050001,
+        "quantity": 2,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 1763990547,
+        "quantity": 1,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 15,
+        "quantity": 1.4
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 1240442689,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 65,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 538,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": false,
+    "self_buffs": []
+  },
+  {
     "id": 1640608630,
     "name": "Craft {0}",
     "time_requirement": 1.6,
@@ -414072,6 +414719,67 @@
     "allow_use_hands": false,
     "is_passive": false,
     "show_in_progression": false,
+    "self_buffs": []
+  },
+  {
+    "id": 1672438747,
+    "name": "Saw {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 0.75,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 20,
+      "tier": 2
+    },
+    "level_requirements": [
+      {
+        "skill_id": 3,
+        "level": 25
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 2,
+        "level": 2,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 1925415440,
+        "quantity": 50,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 3,
+        "quantity": 1.6
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 608402617,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 50,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 157,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": true,
     "self_buffs": []
   },
   {
@@ -425436,6 +426144,81 @@
     "self_buffs": []
   },
   {
+    "id": 1720661106,
+    "name": "Craft {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 0.75,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 937867074,
+      "tier": 1
+    },
+    "level_requirements": [
+      {
+        "skill_id": 15,
+        "level": 1
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 14,
+        "level": 1,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 1823420883,
+        "quantity": 5,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 2050001,
+        "quantity": 2,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 1763990547,
+        "quantity": 1,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 15,
+        "quantity": 1.4
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 1058029102,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 65,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 538,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": false,
+    "self_buffs": []
+  },
+  {
     "id": 1721582457,
     "name": "Scrap {1}",
     "time_requirement": 1.6,
@@ -432841,6 +433624,67 @@
     "allow_use_hands": false,
     "is_passive": false,
     "show_in_progression": false,
+    "self_buffs": []
+  },
+  {
+    "id": 1749703779,
+    "name": "Saw {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 0.75,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 20,
+      "tier": 2
+    },
+    "level_requirements": [
+      {
+        "skill_id": 3,
+        "level": 25
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 2,
+        "level": 2,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 1925415440,
+        "quantity": 50,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 3,
+        "quantity": 1.6
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 1234171694,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 50,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 157,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": true,
     "self_buffs": []
   },
   {
@@ -507336,6 +508180,74 @@
     "self_buffs": []
   },
   {
+    "id": 2074689900,
+    "name": "Saw {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 0.75,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 20,
+      "tier": 3
+    },
+    "level_requirements": [
+      {
+        "skill_id": 3,
+        "level": 35
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 2,
+        "level": 3,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 1202,
+        "quantity": 5,
+        "item_type": "Cargo",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 3100001,
+        "quantity": 70,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 3,
+        "quantity": 1.92
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 500531956,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 50,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 157,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": true,
+    "self_buffs": []
+  },
+  {
     "id": 2074941777,
     "name": "Extract {0}",
     "time_requirement": 1.6,
@@ -515036,6 +515948,549 @@
     "self_buffs": []
   },
   {
+    "id": 2109433902,
+    "name": "Craft {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 1.16,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 1975255542,
+      "tier": 1
+    },
+    "level_requirements": [
+      {
+        "skill_id": 7,
+        "level": 40
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 13,
+        "level": 4,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 4210001,
+        "quantity": 30,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 4210002,
+        "quantity": 10,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 43715291,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 7,
+        "quantity": 2.08
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 2109433901,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 200,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 650,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": true,
+    "self_buffs": []
+  },
+  {
+    "id": 2109440101,
+    "name": "Weave {0}",
+    "time_requirement": 3600.0,
+    "stamina_requirement": 0.0,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 14,
+      "tier": 3
+    },
+    "level_requirements": [
+      {
+        "skill_id": 1,
+        "level": 1
+      }
+    ],
+    "tool_requirements": [],
+    "consumed_item_stacks": [
+      {
+        "item_id": 2109440023,
+        "quantity": 200,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [],
+    "crafted_item_stacks": [
+      {
+        "item_id": 2109440100,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 1,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 0,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": true,
+    "is_passive": true,
+    "show_in_progression": false,
+    "self_buffs": []
+  },
+  {
+    "id": 2109440114,
+    "name": "Craft {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 1.03,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 17,
+      "tier": 3
+    },
+    "level_requirements": [
+      {
+        "skill_id": 10,
+        "level": 35
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 8,
+        "level": 3,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 2109440100,
+        "quantity": 10,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 579543248,
+        "quantity": 2,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 10,
+        "quantity": 1.92
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 2109440110,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 340,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 349,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": true,
+    "self_buffs": []
+  },
+  {
+    "id": 2109440140,
+    "name": "Weave {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 1.03,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 17,
+      "tier": 3
+    },
+    "level_requirements": [
+      {
+        "skill_id": 10,
+        "level": 30
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 8,
+        "level": 3,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 989485035,
+        "quantity": 1,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 3100017,
+        "quantity": 10,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 1463057734,
+        "quantity": 1,
+        "item_type": "Item",
+        "discovery_score": 0,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 2109440023,
+        "quantity": 50,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 1623246356,
+    "full_discovery_score": 3,
+    "experience_per_progress": [
+      {
+        "skill_id": 10,
+        "quantity": 1.92
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 3090002,
+        "quantity": 2,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 170,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 349,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": false,
+    "self_buffs": []
+  },
+  {
+    "id": 2109440141,
+    "name": "Weave {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 1.16,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 17,
+      "tier": 4
+    },
+    "level_requirements": [
+      {
+        "skill_id": 10,
+        "level": 40
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 8,
+        "level": 4,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 1442354536,
+        "quantity": 1,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 4100017,
+        "quantity": 10,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 1463057734,
+        "quantity": 2,
+        "item_type": "Item",
+        "discovery_score": 0,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 2109440023,
+        "quantity": 50,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 43715291,
+    "full_discovery_score": 3,
+    "experience_per_progress": [
+      {
+        "skill_id": 10,
+        "quantity": 2.08
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 4090002,
+        "quantity": 2,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 220,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 349,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": false,
+    "self_buffs": []
+  },
+  {
+    "id": 2109440201,
+    "name": "Craft {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 1.16,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 33,
+      "tier": 4
+    },
+    "level_requirements": [
+      {
+        "skill_id": 11,
+        "level": 42
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 9,
+        "level": 4,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 1688014642,
+        "quantity": 10,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 828972621,
+        "quantity": 100,
+        "item_type": "Item",
+        "discovery_score": 0,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 11,
+        "quantity": 2.08
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 2109440200,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 250,
+    "tool_mesh_index": 1,
+    "recipe_performance_id": 634,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": true,
+    "self_buffs": []
+  },
+  {
+    "id": 2109440203,
+    "name": "Craft {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 1.16,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 33,
+      "tier": 4
+    },
+    "level_requirements": [
+      {
+        "skill_id": 11,
+        "level": 42
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 9,
+        "level": 4,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 1688014642,
+        "quantity": 1,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 828972621,
+        "quantity": 10,
+        "item_type": "Item",
+        "discovery_score": 0,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 11,
+        "quantity": 2.08
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 2109440202,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 100,
+    "tool_mesh_index": 1,
+    "recipe_performance_id": 634,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": true,
+    "self_buffs": []
+  },
+  {
+    "id": 2109440402,
+    "name": "Brew {0}",
+    "time_requirement": 172800.0,
+    "stamina_requirement": 0.0,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 200031066,
+      "tier": 1
+    },
+    "level_requirements": [
+      {
+        "skill_id": 1,
+        "level": 1
+      }
+    ],
+    "tool_requirements": [],
+    "consumed_item_stacks": [
+      {
+        "item_id": 72870367,
+        "quantity": 1,
+        "item_type": "Item",
+        "discovery_score": 0,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 2109440204,
+        "quantity": 10,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [],
+    "crafted_item_stacks": [
+      {
+        "item_id": 2109440400,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 1,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 0,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": true,
+    "is_passive": true,
+    "show_in_progression": false,
+    "self_buffs": []
+  },
+  {
     "id": 2109757908,
     "name": "Craft {0}",
     "time_requirement": 1.6,
@@ -516096,6 +517551,81 @@
     "actions_required": 745,
     "tool_mesh_index": 0,
     "recipe_performance_id": 18,
+    "required_knowledges": [],
+    "blocking_knowledges": [],
+    "hide_without_required_knowledge": false,
+    "hide_with_blocking_knowledges": false,
+    "allow_use_hands": false,
+    "is_passive": false,
+    "show_in_progression": false,
+    "self_buffs": []
+  },
+  {
+    "id": 2114363553,
+    "name": "Craft {0}",
+    "time_requirement": 1.6,
+    "stamina_requirement": 0.75,
+    "tool_durability_lost": 0,
+    "building_requirement": {
+      "building_type": 937867074,
+      "tier": 1
+    },
+    "level_requirements": [
+      {
+        "skill_id": 15,
+        "level": 1
+      }
+    ],
+    "tool_requirements": [
+      {
+        "tool_type": 14,
+        "level": 1,
+        "power": 1
+      }
+    ],
+    "consumed_item_stacks": [
+      {
+        "item_id": 1823420883,
+        "quantity": 5,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 2050001,
+        "quantity": 2,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      },
+      {
+        "item_id": 1763990547,
+        "quantity": 1,
+        "item_type": "Item",
+        "discovery_score": 1,
+        "consumption_chance": 1.0
+      }
+    ],
+    "discovery_triggers": [],
+    "required_claim_tech_id": 0,
+    "full_discovery_score": 1,
+    "experience_per_progress": [
+      {
+        "skill_id": 15,
+        "quantity": 1.4
+      }
+    ],
+    "crafted_item_stacks": [
+      {
+        "item_id": 1196709723,
+        "quantity": 1,
+        "item_type": "Item",
+        "durability": 0
+      }
+    ],
+    "actions_required": 65,
+    "tool_mesh_index": 0,
+    "recipe_performance_id": 538,
     "required_knowledges": [],
     "blocking_knowledges": [],
     "hide_without_required_knowledge": false,

@@ -20,7 +20,7 @@
   },
   {
     "id": 6169195,
-    "name": "Faire Gallant Pair",
+    "name": "Faire Gallant Outfit Pair",
     "description": "Includes the Faire Knight and Faire Ranger outfits.",
     "image_address": "GeneratedIcons/Items/Icons_Faire_Gallant_Bundle",
     "collectible_ids": [
@@ -40,8 +40,8 @@
     "price": 7500,
     "base_price": 10000,
     "quantity": 1,
-    "sorting_priority": 84,
-    "is_enabled": false
+    "sorting_priority": 1195,
+    "is_enabled": true
   },
   {
     "id": 34611822,
@@ -59,7 +59,7 @@
   },
   {
     "id": 37784523,
-    "name": "Homespun Visionary Pair",
+    "name": "Homespun Visionary Outfit Pair",
     "description": "Includes the Homespun Florist and Homespun Painter outfits.",
     "image_address": "PremiumIcons/HomespunVisionaryPair",
     "collectible_ids": [
@@ -79,8 +79,8 @@
     "price": 7500,
     "base_price": 10000,
     "quantity": 1,
-    "sorting_priority": 68,
-    "is_enabled": false
+    "sorting_priority": 1097,
+    "is_enabled": true
   },
   {
     "id": 48560198,
@@ -103,19 +103,18 @@
   },
   {
     "id": 61557407,
-    "name": "Cozy Winter Clothing Bundle",
-    "description": "A bundle of winter clothing that contains a matching winter sweater and beanie for your character. ",
-    "image_address": "UI/SweaterBeanieUI2",
+    "name": "Cozy Winter Outfit",
+    "description": "Includes the Cozy Winter sweater and beanie.",
+    "image_address": "GeneratedIcons/Items/Icon_Winter_Cozy",
     "collectible_ids": [
       1638177178,
-      1645913271,
       972844451
     ],
     "price": 1250,
     "base_price": 1250,
     "quantity": 1,
-    "sorting_priority": 10,
-    "is_enabled": false
+    "sorting_priority": 1300,
+    "is_enabled": true
   },
   {
     "id": 71866248,
@@ -137,19 +136,18 @@
   },
   {
     "id": 75384237,
-    "name": "Festive Winter Clothing Bundle",
-    "description": "A bundle of winter clothing that contains a matching winter sweater and beanie for your character. ",
-    "image_address": "UI/SweaterBeanieUI1",
+    "name": "Festive Winter Outfit",
+    "description": "Includes the Festive Winter sweater and beanie.",
+    "image_address": "GeneratedIcons/Items/Icon_Winter_Festive",
     "collectible_ids": [
       1393313069,
-      420274736,
       156522208
     ],
     "price": 1250,
     "base_price": 1250,
     "quantity": 1,
-    "sorting_priority": 10,
-    "is_enabled": false
+    "sorting_priority": 1299,
+    "is_enabled": true
   },
   {
     "id": 76631839,
@@ -279,19 +277,18 @@
   },
   {
     "id": 114585002,
-    "name": "Knitted Winter Clothing Bundle",
-    "description": "A bundle of winter clothing that contains a matching winter sweater and beanie for your character. ",
-    "image_address": "UI/SweaterBeanieUI3",
+    "name": "Knitted Winter Outfit",
+    "description": "Includes the Knitted Winter sweater and beanie.",
+    "image_address": "GeneratedIcons/Items/Icon_Winter_Knitted",
     "collectible_ids": [
       1112627518,
-      2090014264,
       1996470085
     ],
     "price": 1250,
     "base_price": 1250,
     "quantity": 1,
-    "sorting_priority": 10,
-    "is_enabled": false
+    "sorting_priority": 1298,
+    "is_enabled": true
   },
   {
     "id": 128602240,
@@ -390,8 +387,8 @@
     "price": 7500,
     "base_price": 7500,
     "quantity": 1,
-    "sorting_priority": 78,
-    "is_enabled": false
+    "sorting_priority": 1189,
+    "is_enabled": true
   },
   {
     "id": 221288640,
@@ -466,8 +463,8 @@
     "price": 2000,
     "base_price": 2000,
     "quantity": 1,
-    "sorting_priority": 62,
-    "is_enabled": false
+    "sorting_priority": 1091,
+    "is_enabled": true
   },
   {
     "id": 286814514,
@@ -582,34 +579,28 @@
   },
   {
     "id": 327421456,
-    "name": "Complete Winter Clothing Bundle",
-    "description": "A bundle which contains all the cozy, festive, knitted, patterned, warm and whimsical winter clothing bundles. ",
-    "image_address": "UI/AllBeaniesAllSweatersUI",
+    "name": "Winter Series Outfits",
+    "description": "Includes all six two-piece Winter outfits: Cozy, Festive, Knitted, Patterned, Warm, and Whimsical.",
+    "image_address": "GeneratedIcons/Items/Icon_Winter_Outfit_Bundle",
     "collectible_ids": [
       1638177178,
-      1645913271,
       972844451,
       1393313069,
-      420274736,
       156522208,
       1112627518,
-      2090014264,
       1996470085,
       1897638753,
-      1986891721,
       783680290,
       20898301,
-      499442560,
       1494255786,
       517110148,
-      1001825494,
       713312206
     ],
     "price": 5000,
     "base_price": 5000,
     "quantity": 1,
-    "sorting_priority": 10,
-    "is_enabled": false
+    "sorting_priority": 1293,
+    "is_enabled": true
   },
   {
     "id": 328622422,
@@ -706,6 +697,22 @@
     "is_enabled": false
   },
   {
+    "id": 363761168,
+    "name": "Snowman Trio",
+    "description": "Includes the Red, Blue, and Green Snowman pets.",
+    "image_address": "GeneratedIcons/Items/Icon_Midwinter_Snowman_Bundle",
+    "collectible_ids": [
+      1871476825,
+      797029747,
+      2089411128
+    ],
+    "price": 10000,
+    "base_price": 10000,
+    "quantity": 1,
+    "sorting_priority": 1301,
+    "is_enabled": true
+  },
+  {
     "id": 365543061,
     "name": "Summer Everwoods Cervus Appearance",
     "description": "An appearance that when toggled, applies to all of your Cervus deployables. This appearance is purely cosmetic. You must have a Cervus Mount to use this appearance.",
@@ -722,7 +729,7 @@
   {
     "id": 372168541,
     "name": "Homespun Complete Bundle",
-    "description": "Includes all four Homespun outfits, both pets, the Homespun Goat Mount Appearance, the Homespun Emote Bundle, and 20 Homespun Decoration Materials.",
+    "description": "Includes all four Homespun outfits, both pets, the Homespun Goat Mount Appearance, the Homespun Emote Set, and 20 Homespun Decoration Materials.",
     "image_address": "PremiumIcons/HomespunCompleteBundle",
     "collectible_ids": [
       1375648631,
@@ -779,8 +786,33 @@
     "price": 28000,
     "base_price": 40500,
     "quantity": 1,
-    "sorting_priority": 73,
-    "is_enabled": false
+    "sorting_priority": 3100,
+    "is_enabled": true
+  },
+  {
+    "id": 389527709,
+    "name": "Midwinter Frostbound Outfit Pair",
+    "description": "Includes the Midwinter Nomad and Midwinter Herald outfits.",
+    "image_address": "GeneratedIcons/Items/Icon_Midwinter_Nomad_Herald_Bundle",
+    "collectible_ids": [
+      476242892,
+      1497739311,
+      242636591,
+      1986922601,
+      885972215,
+      1429114725,
+      2073006661,
+      1150386006,
+      131030043,
+      135228156,
+      771003964,
+      2024283095
+    ],
+    "price": 7500,
+    "base_price": 10000,
+    "quantity": 1,
+    "sorting_priority": 1308,
+    "is_enabled": true
   },
   {
     "id": 391343346,
@@ -812,7 +844,7 @@
   },
   {
     "id": 413525581,
-    "name": "Faire Noblewomen Pair",
+    "name": "Faire Noblewomen Outfit Pair",
     "description": "Includes the Faire Princess and Faire Lady outfits.",
     "image_address": "GeneratedIcons/Items/Icons_Faire_Noblewomen_Bundle",
     "collectible_ids": [
@@ -832,8 +864,8 @@
     "price": 7500,
     "base_price": 10000,
     "quantity": 1,
-    "sorting_priority": 85,
-    "is_enabled": false
+    "sorting_priority": 1196,
+    "is_enabled": true
   },
   {
     "id": 420140334,
@@ -1169,19 +1201,18 @@
   },
   {
     "id": 577649825,
-    "name": "Patterned Winter Clothing Bundle",
-    "description": "A bundle of winter clothing that contains a matching winter sweater and beanie for your character. ",
-    "image_address": "UI/SweaterBeanieUI6",
+    "name": "Patterned Winter Outfit",
+    "description": "Includes the Patterned Winter sweater and beanie.",
+    "image_address": "GeneratedIcons/Items/Icon_Winter_Patterned",
     "collectible_ids": [
       1897638753,
-      1986891721,
       783680290
     ],
     "price": 1250,
     "base_price": 1250,
     "quantity": 1,
-    "sorting_priority": 10,
-    "is_enabled": false
+    "sorting_priority": 1296,
+    "is_enabled": true
   },
   {
     "id": 591295842,
@@ -1510,8 +1541,8 @@
     "price": 20000,
     "base_price": 33500,
     "quantity": 1,
-    "sorting_priority": 72,
-    "is_enabled": false
+    "sorting_priority": 2200,
+    "is_enabled": true
   },
   {
     "id": 685216797,
@@ -1594,8 +1625,8 @@
     "price": 5000,
     "base_price": 5000,
     "quantity": 1,
-    "sorting_priority": 56,
-    "is_enabled": false
+    "sorting_priority": 1085,
+    "is_enabled": true
   },
   {
     "id": 710814793,
@@ -1615,7 +1646,7 @@
   {
     "id": 721391144,
     "name": "Buttons",
-    "description": "A cute and playful little pig that you could keep as a pet. Once purchased, it could be summoned to ",
+    "description": "A cute and playful little pig companion.",
     "image_address": "PremiumIcons/PremiumPigPet",
     "collectible_ids": [
       1356818281
@@ -1623,8 +1654,8 @@
     "price": 7500,
     "base_price": 7500,
     "quantity": 1,
-    "sorting_priority": 57,
-    "is_enabled": false
+    "sorting_priority": 1086,
+    "is_enabled": true
   },
   {
     "id": 734664968,
@@ -1678,7 +1709,7 @@
   },
   {
     "id": 739653743,
-    "name": "Faire Favored Pair",
+    "name": "Faire Favored Outfit Pair",
     "description": "Includes the Faire Princess and Faire Knight outfits.",
     "image_address": "GeneratedIcons/Items/Icons_Faire_Favored_Bundle",
     "collectible_ids": [
@@ -1698,8 +1729,8 @@
     "price": 7500,
     "base_price": 10000,
     "quantity": 1,
-    "sorting_priority": 86,
-    "is_enabled": false
+    "sorting_priority": 1197,
+    "is_enabled": true
   },
   {
     "id": 747561879,
@@ -1756,8 +1787,8 @@
     "price": 7500,
     "base_price": 7500,
     "quantity": 1,
-    "sorting_priority": 59,
-    "is_enabled": false
+    "sorting_priority": 1088,
+    "is_enabled": true
   },
   {
     "id": 776168039,
@@ -1899,19 +1930,18 @@
   },
   {
     "id": 833129905,
-    "name": "Warm Winter Clothing Bundle",
-    "description": "A bundle of winter clothing that contains a matching winter sweater and beanie for your character.",
-    "image_address": "UI/SweaterBeanieUI4",
+    "name": "Warm Winter Outfit",
+    "description": "Includes the Warm Winter sweater and beanie.",
+    "image_address": "GeneratedIcons/Items/Icon_Winter_Warm",
     "collectible_ids": [
       20898301,
-      499442560,
       1494255786
     ],
     "price": 1250,
     "base_price": 1250,
     "quantity": 1,
-    "sorting_priority": 10,
-    "is_enabled": false
+    "sorting_priority": 1295,
+    "is_enabled": true
   },
   {
     "id": 838702697,
@@ -1929,17 +1959,37 @@
   },
   {
     "id": 865037543,
-    "name": "THIS MUST BE UPDATED TO USE COLLECTIBLE LISTS BEFORE RERELEASE",
-    "description": "A bundle of various midwinter cabin furniture that could be used to decorate your house and town. Once this bundle is purchased, you can right click it and click \"Convert to Deed\" to receive it as an item in your inventory. It can then be unpacked into your items!",
-    "image_address": "PremiumIcons/WinterFurnitureBundle",
+    "name": "Midwinter Cabin Furniture Set",
+    "description": "Includes 21 Midwinter Cabin furniture pieces across 16 designs, including two each of the Chair, Lantern, Room Divider, Tall Lantern, and Whimsical Rug.",
+    "image_address": "GeneratedIcons/Items/Icon_Midwinter_Decoration_Materials",
     "collectible_ids": [
-      1863900033
+      1161020452,
+      1441436391,
+      1441436391,
+      1309265947,
+      2028278058,
+      2060533796,
+      1855409370,
+      466597119,
+      1912186521,
+      1912186521,
+      1448245922,
+      1629522306,
+      911886611,
+      945017808,
+      1991774675,
+      1991774675,
+      1987677261,
+      365584277,
+      365584277,
+      54093363,
+      54093363
     ],
     "price": 7500,
     "base_price": 7500,
     "quantity": 1,
-    "sorting_priority": 10,
-    "is_enabled": false
+    "sorting_priority": 1297,
+    "is_enabled": true
   },
   {
     "id": 876293153,
@@ -2069,8 +2119,8 @@
     "price": 1500,
     "base_price": 1500,
     "quantity": 5,
-    "sorting_priority": 69,
-    "is_enabled": false
+    "sorting_priority": 1098,
+    "is_enabled": true
   },
   {
     "id": 948259679,
@@ -2198,6 +2248,31 @@
     "is_enabled": true
   },
   {
+    "id": 978186301,
+    "name": "Midwinter Celebrant Outfit Pair",
+    "description": "Includes the Midwinter Charmer and Midwinter Herald outfits.",
+    "image_address": "GeneratedIcons/Items/Icon_Midwinter_Charmer_Herald_Bundle",
+    "collectible_ids": [
+      509536254,
+      782080645,
+      1255436226,
+      403988453,
+      1713234021,
+      586989789,
+      2073006661,
+      1150386006,
+      131030043,
+      135228156,
+      771003964,
+      2024283095
+    ],
+    "price": 7500,
+    "base_price": 10000,
+    "quantity": 1,
+    "sorting_priority": 1306,
+    "is_enabled": true
+  },
+  {
     "id": 982429479,
     "name": "Everwoods Top Off Bundle",
     "description": "Contains all new Everwoods content while excluding the original Everwoods Outfits. Contains the Autumn Everwood Outfits, the deer pets Daisy and Maple, a Summer and Autumn Everwoods Cervus Mount Appearance and 20 Everwoods Decor Tokens.",
@@ -2247,6 +2322,43 @@
     "is_enabled": false
   },
   {
+    "id": 984142783,
+    "name": "Midwinter Series Outfits",
+    "description": "Includes all four six-piece Midwinter outfits: Voyager, Charmer, Nomad, and Herald.",
+    "image_address": "GeneratedIcons/Items/Icon_Midwinter_Outfit_Bundle",
+    "collectible_ids": [
+      1584420722,
+      828359318,
+      1455682219,
+      2031634706,
+      1629633098,
+      473320504,
+      509536254,
+      782080645,
+      1255436226,
+      403988453,
+      1713234021,
+      586989789,
+      476242892,
+      1497739311,
+      242636591,
+      1986922601,
+      885972215,
+      1429114725,
+      2073006661,
+      1150386006,
+      131030043,
+      135228156,
+      771003964,
+      2024283095
+    ],
+    "price": 12500,
+    "base_price": 15000,
+    "quantity": 1,
+    "sorting_priority": 1310,
+    "is_enabled": true
+  },
+  {
     "id": 984336888,
     "name": "Pushups",
     "description": "Teaches your character to use the Pushups emote.",
@@ -2271,13 +2383,13 @@
     "price": 7500,
     "base_price": 7500,
     "quantity": 1,
-    "sorting_priority": 58,
-    "is_enabled": false
+    "sorting_priority": 1087,
+    "is_enabled": true
   },
   {
     "id": 1007105571,
     "name": "Faire Complete Bundle",
-    "description": "Includes all four Faire outfits, both pets, both Equous Mount Appearances, and 20 Faire Decoration Materials.",
+    "description": "Includes all four Faire outfits, both pets, both Equous Mount Appearances, 20 Faire Decoration Materials, and 4 Regal Fabric.",
     "image_address": "GeneratedIcons/Items/Icons_Faire_Complete_Bundle",
     "collectible_ids": [
       541237784,
@@ -2336,8 +2448,8 @@
     "price": 28000,
     "base_price": 48000,
     "quantity": 1,
-    "sorting_priority": 91,
-    "is_enabled": false
+    "sorting_priority": 3200,
+    "is_enabled": true
   },
   {
     "id": 1011900152,
@@ -2552,8 +2664,8 @@
     "price": 10000,
     "base_price": 15000,
     "quantity": 1,
-    "sorting_priority": 83,
-    "is_enabled": false
+    "sorting_priority": 1194,
+    "is_enabled": true
   },
   {
     "id": 1108045976,
@@ -2567,8 +2679,8 @@
     "price": 10000,
     "base_price": 15000,
     "quantity": 1,
-    "sorting_priority": 64,
-    "is_enabled": false
+    "sorting_priority": 1093,
+    "is_enabled": true
   },
   {
     "id": 1123818832,
@@ -2586,13 +2698,32 @@
     "price": 5000,
     "base_price": 5000,
     "quantity": 1,
-    "sorting_priority": 77,
-    "is_enabled": false
+    "sorting_priority": 1188,
+    "is_enabled": true
+  },
+  {
+    "id": 1132108531,
+    "name": "Midwinter Nomad Outfit",
+    "description": "Includes all six pieces of the Midwinter Nomad outfit.",
+    "image_address": "GeneratedIcons/Items/Icon_Midwinter_Nomad",
+    "collectible_ids": [
+      476242892,
+      1497739311,
+      242636591,
+      1986922601,
+      885972215,
+      1429114725
+    ],
+    "price": 5000,
+    "base_price": 5000,
+    "quantity": 1,
+    "sorting_priority": 1303,
+    "is_enabled": true
   },
   {
     "id": 1146540547,
     "name": "Homespun Artisan Outfit",
-    "description": "A bundle which contains the Homespun Artisan outfit. This outfit includes a head, torso, belt, hand, leg and feet slot clothing piece. ",
+    "description": "Includes the six-piece Homespun Artisan outfit.",
     "image_address": "PremiumIcons/HomespunArtisanOutfit",
     "collectible_ids": [
       115166866,
@@ -2605,8 +2736,8 @@
     "price": 5000,
     "base_price": 5000,
     "quantity": 1,
-    "sorting_priority": 53,
-    "is_enabled": false
+    "sorting_priority": 1082,
+    "is_enabled": true
   },
   {
     "id": 1217687147,
@@ -2696,8 +2827,8 @@
     "price": 20000,
     "base_price": 35000,
     "quantity": 1,
-    "sorting_priority": 90,
-    "is_enabled": false
+    "sorting_priority": 2300,
+    "is_enabled": true
   },
   {
     "id": 1262764715,
@@ -2724,7 +2855,7 @@
   },
   {
     "id": 1281901228,
-    "name": "Homespun Wildflower Pair",
+    "name": "Homespun Wildflower Outfit Pair",
     "description": "Includes the Homespun Dreamer and Homespun Florist outfits.",
     "image_address": "PremiumIcons/HomespunWildflowerPair",
     "collectible_ids": [
@@ -2744,8 +2875,8 @@
     "price": 7500,
     "base_price": 10000,
     "quantity": 1,
-    "sorting_priority": 67,
-    "is_enabled": false
+    "sorting_priority": 1096,
+    "is_enabled": true
   },
   {
     "id": 1288511535,
@@ -2804,6 +2935,96 @@
     "is_enabled": true
   },
   {
+    "id": 1308307119,
+    "name": "Midwinter Hearthside Outfit Pair",
+    "description": "Includes the Midwinter Voyager and Midwinter Charmer outfits.",
+    "image_address": "GeneratedIcons/Items/Icon_Midwinter_Voyager_Charmer_Bundle",
+    "collectible_ids": [
+      1584420722,
+      828359318,
+      1455682219,
+      2031634706,
+      1629633098,
+      473320504,
+      509536254,
+      782080645,
+      1255436226,
+      403988453,
+      1713234021,
+      586989789
+    ],
+    "price": 7500,
+    "base_price": 10000,
+    "quantity": 1,
+    "sorting_priority": 1309,
+    "is_enabled": true
+  },
+  {
+    "id": 1343772830,
+    "name": "Midwinter Series Bundle",
+    "description": "Includes all four Midwinter outfits, Snowball, one Midwinter Cabin Furniture Set, and the Festive (red), Patterned, and Knitted (green) Winter sweaters and matching beanies.",
+    "image_address": "GeneratedIcons/Items/Icon_Midwinter_Mega_Bundle",
+    "collectible_ids": [
+      1584420722,
+      828359318,
+      1455682219,
+      2031634706,
+      1629633098,
+      473320504,
+      509536254,
+      782080645,
+      1255436226,
+      403988453,
+      1713234021,
+      586989789,
+      476242892,
+      1497739311,
+      242636591,
+      1986922601,
+      885972215,
+      1429114725,
+      2073006661,
+      1150386006,
+      131030043,
+      135228156,
+      771003964,
+      2024283095,
+      2103338593,
+      1161020452,
+      1441436391,
+      1441436391,
+      1309265947,
+      2028278058,
+      2060533796,
+      1855409370,
+      466597119,
+      1912186521,
+      1912186521,
+      1448245922,
+      1629522306,
+      911886611,
+      945017808,
+      1991774675,
+      1991774675,
+      1987677261,
+      365584277,
+      365584277,
+      54093363,
+      54093363,
+      1393313069,
+      156522208,
+      1897638753,
+      783680290,
+      1112627518,
+      1996470085
+    ],
+    "price": 20000,
+    "base_price": 20000,
+    "quantity": 1,
+    "sorting_priority": 2400,
+    "is_enabled": true
+  },
+  {
     "id": 1347498546,
     "name": "Classic Sunglasses",
     "description": "Premium face accessory cosmetic.",
@@ -2816,6 +3037,25 @@
     "quantity": 1,
     "sorting_priority": 4,
     "is_enabled": false
+  },
+  {
+    "id": 1362559616,
+    "name": "Midwinter Charmer Outfit",
+    "description": "Includes all six pieces of the Midwinter Charmer outfit.",
+    "image_address": "GeneratedIcons/Items/Icon_Midwinter_Charmer",
+    "collectible_ids": [
+      509536254,
+      782080645,
+      1255436226,
+      403988453,
+      1713234021,
+      586989789
+    ],
+    "price": 5000,
+    "base_price": 5000,
+    "quantity": 1,
+    "sorting_priority": 1304,
+    "is_enabled": true
   },
   {
     "id": 1367162824,
@@ -2863,7 +3103,7 @@
   },
   {
     "id": 1409614143,
-    "name": "Mount Appearance Pair",
+    "name": "Faire Equous Appearance Pair",
     "description": "Includes the Jousting and Unihorn Equous Mount Appearances.",
     "image_address": "GeneratedIcons/Items/Icons_Faire_Horse_Pair",
     "collectible_ids": [
@@ -2873,8 +3113,8 @@
     "price": 10000,
     "base_price": 15000,
     "quantity": 1,
-    "sorting_priority": 82,
-    "is_enabled": false
+    "sorting_priority": 1193,
+    "is_enabled": true
   },
   {
     "id": 1421197850,
@@ -2887,8 +3127,8 @@
     "price": 7500,
     "base_price": 7500,
     "quantity": 1,
-    "sorting_priority": 80,
-    "is_enabled": false
+    "sorting_priority": 1191,
+    "is_enabled": true
   },
   {
     "id": 1436162412,
@@ -2976,8 +3216,8 @@
     "price": 7500,
     "base_price": 7500,
     "quantity": 1,
-    "sorting_priority": 81,
-    "is_enabled": false
+    "sorting_priority": 1192,
+    "is_enabled": true
   },
   {
     "id": 1463071784,
@@ -3013,18 +3253,119 @@
     "is_enabled": true
   },
   {
-    "id": 1523147251,
-    "name": "THIS MUST BE UPDATED TO USE COLLECTIBLE LISTS BEFORE RERELEASE",
-    "description": "A massive premium bundle containing many premium items.  Contains: both Everwoods Outfits, Snowball (Pet), an exclusive Golden Party Hat, the Complete Sweater Bundle, 2 sets of the Midwinter Cabin Furniture, 300 Gilded Tiles, and 4 Regal Fabric. Once purchased, you can find the bundle in the \"Premium Items\" section of your vault",
-    "image_address": "PremiumIcons/HolidayBundle",
+    "id": 1517668204,
+    "name": "Midwinter Herald Outfit",
+    "description": "Includes all six pieces of the Midwinter Herald outfit.",
+    "image_address": "GeneratedIcons/Items/Icon_Midwinter_Herald",
     "collectible_ids": [
-      1459959112
+      2073006661,
+      1150386006,
+      131030043,
+      135228156,
+      771003964,
+      2024283095
     ],
-    "price": 20000,
+    "price": 5000,
+    "base_price": 5000,
+    "quantity": 1,
+    "sorting_priority": 1302,
+    "is_enabled": true
+  },
+  {
+    "id": 1523147251,
+    "name": "Midwinter Complete Bundle",
+    "description": "Includes the Midwinter Voyager, Midwinter Charmer, Midwinter Nomad, and Midwinter Herald outfits, Snowball, all three Snowman pets, a Golden Party Hat, all six Winter sweaters and matching beanies, and two Midwinter Cabin Furniture Sets.",
+    "image_address": "GeneratedIcons/Items/Icon_Midwinter_Complete_Bundle",
+    "collectible_ids": [
+      1584420722,
+      828359318,
+      1455682219,
+      2031634706,
+      1629633098,
+      473320504,
+      509536254,
+      782080645,
+      1255436226,
+      403988453,
+      1713234021,
+      586989789,
+      476242892,
+      1497739311,
+      242636591,
+      1986922601,
+      885972215,
+      1429114725,
+      2073006661,
+      1150386006,
+      131030043,
+      135228156,
+      771003964,
+      2024283095,
+      1640641201,
+      2103338593,
+      1871476825,
+      797029747,
+      2089411128,
+      1161020452,
+      1441436391,
+      1441436391,
+      1309265947,
+      2028278058,
+      2060533796,
+      1855409370,
+      466597119,
+      1912186521,
+      1912186521,
+      1448245922,
+      1629522306,
+      911886611,
+      945017808,
+      1991774675,
+      1991774675,
+      1987677261,
+      365584277,
+      365584277,
+      54093363,
+      54093363,
+      1161020452,
+      1441436391,
+      1441436391,
+      1309265947,
+      2028278058,
+      2060533796,
+      1855409370,
+      466597119,
+      1912186521,
+      1912186521,
+      1448245922,
+      1629522306,
+      911886611,
+      945017808,
+      1991774675,
+      1991774675,
+      1987677261,
+      365584277,
+      365584277,
+      54093363,
+      54093363,
+      972844451,
+      1638177178,
+      156522208,
+      1393313069,
+      1996470085,
+      1112627518,
+      783680290,
+      1897638753,
+      1494255786,
+      20898301,
+      713312206,
+      517110148
+    ],
+    "price": 30000,
     "base_price": 50000,
     "quantity": 1,
-    "sorting_priority": 10,
-    "is_enabled": false
+    "sorting_priority": 3300,
+    "is_enabled": true
   },
   {
     "id": 1535945474,
@@ -3076,7 +3417,7 @@
   },
   {
     "id": 1549079822,
-    "name": "Faire Outfit Bundle",
+    "name": "Faire Series Outfits",
     "description": "Includes all four Faire outfits.",
     "image_address": "GeneratedIcons/Items/Icons_Faire_Outfits_Bundle",
     "collectible_ids": [
@@ -3108,8 +3449,8 @@
     "price": 12500,
     "base_price": 20000,
     "quantity": 1,
-    "sorting_priority": 89,
-    "is_enabled": false
+    "sorting_priority": 1200,
+    "is_enabled": true
   },
   {
     "id": 1553343509,
@@ -3194,8 +3535,8 @@
   },
   {
     "id": 1614330779,
-    "name": "Homespun Top Off Bundle",
-    "description": "Includes the Homespun Visionary Pair, Pepper, the Homespun Goat Mount Appearance, and 20 Homespun Decoration Materials.",
+    "name": "Homespun Top Off Set",
+    "description": "Includes the Homespun Visionary Outfit Pair, Pepper, the Homespun Goat Mount Appearance, and 20 Homespun Decoration Materials.",
     "image_address": "PremiumIcons/HomespunTopOffBundle",
     "collectible_ids": [
       949150467,
@@ -3236,8 +3577,8 @@
     "price": 17500,
     "base_price": 28500,
     "quantity": 1,
-    "sorting_priority": 71,
-    "is_enabled": false
+    "sorting_priority": 1100,
+    "is_enabled": true
   },
   {
     "id": 1627555562,
@@ -3255,7 +3596,7 @@
   },
   {
     "id": 1640628364,
-    "name": "Homespun Cottage Pair",
+    "name": "Homespun Cottage Outfit Pair",
     "description": "Includes the Homespun Dreamer and Homespun Artisan outfits.",
     "image_address": "PremiumIcons/HomespunOutfitBundle",
     "collectible_ids": [
@@ -3275,8 +3616,8 @@
     "price": 7500,
     "base_price": 10000,
     "quantity": 1,
-    "sorting_priority": 65,
-    "is_enabled": false
+    "sorting_priority": 1094,
+    "is_enabled": true
   },
   {
     "id": 1646981181,
@@ -3299,7 +3640,7 @@
   },
   {
     "id": 1647928867,
-    "name": "Faire Devoted Pair",
+    "name": "Faire Devoted Outfit Pair",
     "description": "Includes the Faire Lady and Faire Ranger outfits.",
     "image_address": "GeneratedIcons/Items/Icons_Faire_Devoted_Bundle",
     "collectible_ids": [
@@ -3319,8 +3660,8 @@
     "price": 7500,
     "base_price": 10000,
     "quantity": 1,
-    "sorting_priority": 87,
-    "is_enabled": false
+    "sorting_priority": 1198,
+    "is_enabled": true
   },
   {
     "id": 1656364432,
@@ -3397,7 +3738,7 @@
   },
   {
     "id": 1662546528,
-    "name": "Homespun Tradesman Pair",
+    "name": "Homespun Tradesman Outfit Pair",
     "description": "Includes the Homespun Artisan and Homespun Painter outfits.",
     "image_address": "PremiumIcons/HomespunTradesmanPair",
     "collectible_ids": [
@@ -3417,8 +3758,8 @@
     "price": 7500,
     "base_price": 10000,
     "quantity": 1,
-    "sorting_priority": 66,
-    "is_enabled": false
+    "sorting_priority": 1095,
+    "is_enabled": true
   },
   {
     "id": 1695638959,
@@ -3489,8 +3830,8 @@
     "price": 1500,
     "base_price": 1500,
     "quantity": 1,
-    "sorting_priority": 61,
-    "is_enabled": false
+    "sorting_priority": 1090,
+    "is_enabled": true
   },
   {
     "id": 1714656189,
@@ -3649,8 +3990,8 @@
     "price": 1500,
     "base_price": 1500,
     "quantity": 1,
-    "sorting_priority": 60,
-    "is_enabled": false
+    "sorting_priority": 1089,
+    "is_enabled": true
   },
   {
     "id": 1813947968,
@@ -3765,12 +4106,12 @@
     "price": 1500,
     "base_price": 1500,
     "quantity": 5,
-    "sorting_priority": 88,
-    "is_enabled": false
+    "sorting_priority": 1199,
+    "is_enabled": true
   },
   {
     "id": 1879088826,
-    "name": "Homespun Outfit Bundle",
+    "name": "Homespun Series Outfits",
     "description": "Includes all four six-piece Homespun outfits.",
     "image_address": "PremiumIcons/HomespunOutfitBundleAll",
     "collectible_ids": [
@@ -3802,8 +4143,8 @@
     "price": 12500,
     "base_price": 20000,
     "quantity": 1,
-    "sorting_priority": 70,
-    "is_enabled": false
+    "sorting_priority": 1099,
+    "is_enabled": true
   },
   {
     "id": 1887206063,
@@ -3833,6 +4174,25 @@
     "base_price": 7000,
     "quantity": 1,
     "sorting_priority": 792,
+    "is_enabled": true
+  },
+  {
+    "id": 1920388848,
+    "name": "Midwinter Voyager Outfit",
+    "description": "Includes all six pieces of the Midwinter Voyager outfit.",
+    "image_address": "GeneratedIcons/Items/Icon_Midwinter_Voyager",
+    "collectible_ids": [
+      1584420722,
+      828359318,
+      1455682219,
+      2031634706,
+      1629633098,
+      473320504
+    ],
+    "price": 5000,
+    "base_price": 5000,
+    "quantity": 1,
+    "sorting_priority": 1305,
     "is_enabled": true
   },
   {
@@ -3898,8 +4258,8 @@
   },
   {
     "id": 1930304935,
-    "name": "Homespun Emote Bundle",
-    "description": "Includes Cloud Watching, Look at the Clouds, and Folksy.",
+    "name": "Homespun Emote Set",
+    "description": "Includes the Cloudwatching, Look at the Clouds, and Folksy Dance emotes.",
     "image_address": "PremiumIcons/HomespunEmoteBundle",
     "collectible_ids": [
       2117618235,
@@ -3909,8 +4269,8 @@
     "price": 4500,
     "base_price": 5000,
     "quantity": 1,
-    "sorting_priority": 63,
-    "is_enabled": false
+    "sorting_priority": 1092,
+    "is_enabled": true
   },
   {
     "id": 1945159732,
@@ -3992,8 +4352,8 @@
     "price": 5000,
     "base_price": 5000,
     "quantity": 1,
-    "sorting_priority": 75,
-    "is_enabled": false
+    "sorting_priority": 1186,
+    "is_enabled": true
   },
   {
     "id": 1947994225,
@@ -4087,6 +4447,31 @@
     "is_enabled": false
   },
   {
+    "id": 1951964263,
+    "name": "Midwinter Wayfarer Outfit Pair",
+    "description": "Includes the Midwinter Voyager and Midwinter Nomad outfits.",
+    "image_address": "GeneratedIcons/Items/Icon_Midwinter_Voyager_Nomad_Bundle",
+    "collectible_ids": [
+      1584420722,
+      828359318,
+      1455682219,
+      2031634706,
+      1629633098,
+      473320504,
+      476242892,
+      1497739311,
+      242636591,
+      1986922601,
+      885972215,
+      1429114725
+    ],
+    "price": 7500,
+    "base_price": 10000,
+    "quantity": 1,
+    "sorting_priority": 1307,
+    "is_enabled": true
+  },
+  {
     "id": 1953565500,
     "name": "Cabana Icon",
     "description": "Includes the full Cabana Icon outfit.",
@@ -4115,8 +4500,8 @@
     "price": 7500,
     "base_price": 7500,
     "quantity": 1,
-    "sorting_priority": 79,
-    "is_enabled": false
+    "sorting_priority": 1190,
+    "is_enabled": true
   },
   {
     "id": 1959099799,
@@ -4153,8 +4538,8 @@
     "price": 5000,
     "base_price": 5000,
     "quantity": 1,
-    "sorting_priority": 74,
-    "is_enabled": false
+    "sorting_priority": 1185,
+    "is_enabled": true
   },
   {
     "id": 1966694828,
@@ -4186,8 +4571,8 @@
     "price": 5000,
     "base_price": 5000,
     "quantity": 1,
-    "sorting_priority": 76,
-    "is_enabled": false
+    "sorting_priority": 1187,
+    "is_enabled": true
   },
   {
     "id": 1989769663,
@@ -4271,7 +4656,7 @@
   {
     "id": 1998180850,
     "name": "Homespun Dreamer Outfit",
-    "description": "A bundle which contains the Homespun Dreamer outfit. This outfit includes a head, torso, belt, hand, leg and feet slot clothing piece. ",
+    "description": "Includes the six-piece Homespun Dreamer outfit.",
     "image_address": "PremiumIcons/HomespunDreamerOutfit",
     "collectible_ids": [
       527361830,
@@ -4284,8 +4669,8 @@
     "price": 5000,
     "base_price": 5000,
     "quantity": 1,
-    "sorting_priority": 54,
-    "is_enabled": false
+    "sorting_priority": 1083,
+    "is_enabled": true
   },
   {
     "id": 2004050083,
@@ -4303,8 +4688,8 @@
     "price": 5000,
     "base_price": 5000,
     "quantity": 1,
-    "sorting_priority": 55,
-    "is_enabled": false
+    "sorting_priority": 1084,
+    "is_enabled": true
   },
   {
     "id": 2012270438,
@@ -4317,8 +4702,8 @@
     "price": 7500,
     "base_price": 7500,
     "quantity": 1,
-    "sorting_priority": 4,
-    "is_enabled": false
+    "sorting_priority": 1292,
+    "is_enabled": true
   },
   {
     "id": 2015000041,
@@ -4778,19 +5163,18 @@
   },
   {
     "id": 2077792531,
-    "name": "Whimsical Winter Clothing Bundle",
-    "description": "A bundle of winter clothing that contains a matching winter sweater and beanie for your character.",
-    "image_address": "UI/SweaterBeanieUI5",
+    "name": "Whimsical Winter Outfit",
+    "description": "Includes the Whimsical Winter sweater and beanie.",
+    "image_address": "GeneratedIcons/Items/Icon_Winter_Whimsical",
     "collectible_ids": [
       517110148,
-      1001825494,
       713312206
     ],
     "price": 1250,
     "base_price": 1250,
     "quantity": 1,
-    "sorting_priority": 10,
-    "is_enabled": false
+    "sorting_priority": 1294,
+    "is_enabled": true
   },
   {
     "id": 2085225284,
