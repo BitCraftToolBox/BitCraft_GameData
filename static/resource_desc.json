@@ -34880,6 +34880,56 @@
     ]
   },
   {
+    "id": 244870985,
+    "name": "Winter Light (III)",
+    "description": "Gather this winter light to continue the holiday trail.",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/WinterLightIII",
+    "icon_asset_name": "GeneratedIcons/Other/Buildings/HolidayLampPostBrightWhite",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 1,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Seasonal Resource",
+    "rarity": [
+      1,
+      {}
+    ],
+    "compendium_entry": true,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
     "id": 246146358,
     "name": "Rathium Vein Interior Depleted",
     "description": "",
@@ -52433,6 +52483,56 @@
     ],
     "tier": 8,
     "tag": "Ore Vein",
+    "rarity": [
+      1,
+      {}
+    ],
+    "compendium_entry": true,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 682263324,
+    "name": "Winter Light (I)",
+    "description": "Gather this winter light to continue the holiday trail.",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/WinterLightI",
+    "icon_asset_name": "GeneratedIcons/Other/Buildings/HolidayLampPostCoolWhite",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 1,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Seasonal Resource",
     "rarity": [
       1,
       {}
@@ -75582,7 +75682,7 @@
     "ignore_damage": false,
     "despawn_time": 0.0,
     "model_asset_name": "Resources/WinterSnow",
-    "icon_asset_name": "GeneratedIcons/Other/GeneratedIcons/Other/Buildings/snowResource",
+    "icon_asset_name": "GeneratedIcons/Other/SnowPile",
     "on_destroy_yield": [],
     "on_destroy_yield_resource_id": 0,
     "spawn_priority": 1,
@@ -75602,10 +75702,60 @@
       1,
       {}
     ],
-    "compendium_entry": false,
+    "compendium_entry": true,
     "enemy_params_id": [],
     "scheduled_respawn_time": 600.0,
     "not_respawning": false,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1077298698,
+    "name": "Winter Light (IV)",
+    "description": "Gather this winter light to continue the holiday trail.",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/WinterLightIV",
+    "icon_asset_name": "GeneratedIcons/Other/Buildings/HolidayLampPostSoftWhite",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 1,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Seasonal Resource",
+    "rarity": [
+      1,
+      {}
+    ],
+    "compendium_entry": true,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
     "show_time_left": false,
     "on_destroy_yield_resource_chance": 1.0,
     "on_destroy_yield_resource_min_radius": 0,
@@ -88283,6 +88433,56 @@
     ]
   },
   {
+    "id": 1364517437,
+    "name": "Winter Light (II)",
+    "description": "Gather this winter light to continue the holiday trail.",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/WinterLightII",
+    "icon_asset_name": "GeneratedIcons/Other/Buildings/HolidayLampPostIcyWhite",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 1,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Seasonal Resource",
+    "rarity": [
+      1,
+      {}
+    ],
+    "compendium_entry": true,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
     "id": 1365934955,
     "name": "Luminite Vein Interior Depleted",
     "description": "",
@@ -88580,6 +88780,104 @@
       {}
     ],
     "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1373910793,
+    "name": "Giant Holiday Tree",
+    "description": "Celebrate the holidays after gathering all five Winter Lights to receive a day of bonus experience.",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/GiantHolidayTree",
+    "icon_asset_name": "GeneratedIcons/Other/GeneratedIcons/Other/Buildings/holidayTree",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 1,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Seasonal Resource",
+    "rarity": [
+      1,
+      {}
+    ],
+    "compendium_entry": true,
     "enemy_params_id": [],
     "scheduled_respawn_time": 0.0,
     "not_respawning": true,
@@ -98795,7 +99093,7 @@
     "enemy_params_id": [],
     "scheduled_respawn_time": 0.0,
     "not_respawning": false,
-    "show_time_left": false,
+    "show_time_left": true,
     "on_destroy_yield_resource_chance": 1.0,
     "on_destroy_yield_resource_min_radius": 0,
     "on_destroy_yield_resource_max_radius": 0,
@@ -100301,7 +100599,7 @@
     "ignore_damage": true,
     "despawn_time": 0.0,
     "model_asset_name": "Resources/GoldenGift",
-    "icon_asset_name": "GeneratedIcons/Other/GeneratedIcons/Other/Gift",
+    "icon_asset_name": "GeneratedIcons/Other/LostGift",
     "on_destroy_yield": [],
     "on_destroy_yield_resource_id": 0,
     "spawn_priority": 1,
@@ -115589,6 +115887,56 @@
     ]
   },
   {
+    "id": 1656516829,
+    "name": "Winter Light (V)",
+    "description": "Gather this winter light to continue the holiday trail.",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/WinterLightV",
+    "icon_asset_name": "GeneratedIcons/Other/Buildings/HolidayLampPostWarmWhite",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 1,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Seasonal Resource",
+    "rarity": [
+      1,
+      {}
+    ],
+    "compendium_entry": true,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
     "id": 1657885116,
     "name": "Pristine Mushroom",
     "description": "",
@@ -123479,6 +123827,10590 @@
     "enemy_params_id": [],
     "scheduled_respawn_time": 600.0,
     "not_respawning": false,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501001,
+    "name": "Rumbagh's Autumn Forest Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501002,
+    "name": "Rumbagh's Autumn Forest Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501003,
+    "name": "Rumbagh's Breezy Grasslands Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501004,
+    "name": "Rumbagh's Breezy Grasslands Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501005,
+    "name": "Rumbagh's Calm Forest Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501006,
+    "name": "Rumbagh's Calm Forest Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501007,
+    "name": "Rumbagh's Cave Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501008,
+    "name": "Rumbagh's Cave Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501009,
+    "name": "Rumbagh's Deserted Beach Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501010,
+    "name": "Rumbagh's Deserted Beach Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501011,
+    "name": "Rumbagh's Desert Wasteland Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501012,
+    "name": "Rumbagh's Desert Wasteland Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501013,
+    "name": "Rumbagh's Jungle Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501014,
+    "name": "Rumbagh's Jungle Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501015,
+    "name": "Rumbagh's Misty Tundra Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501016,
+    "name": "Rumbagh's Misty Tundra Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501017,
+    "name": "Rumbagh's Open Ocean Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501018,
+    "name": "Rumbagh's Open Ocean Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501019,
+    "name": "Rumbagh's Pine Woods Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501020,
+    "name": "Rumbagh's Pine Woods Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501021,
+    "name": "Rumbagh's Rocky Garden Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501022,
+    "name": "Rumbagh's Rocky Garden Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501023,
+    "name": "Rumbagh's Safe Meadows Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501024,
+    "name": "Rumbagh's Safe Meadows Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501025,
+    "name": "Rumbagh's Sapwoods Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501026,
+    "name": "Rumbagh's Sapwoods Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501027,
+    "name": "Rumbagh's Snowy Peaks Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501028,
+    "name": "Rumbagh's Snowy Peaks Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501029,
+    "name": "Rumbagh's Swamp Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501030,
+    "name": "Rumbagh's Swamp Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501031,
+    "name": "Rumbagh's Tropical Canopy Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501032,
+    "name": "Rumbagh's Tropical Canopy Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501033,
+    "name": "Rumbagh's Uncharted Ocean Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501034,
+    "name": "Rumbagh's Uncharted Ocean Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501035,
+    "name": "Rumbagh's Volcanic Crag Storehouse",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingStorehouse",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingStorehouse",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -4,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -3,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -2,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        -1,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        0,
+        4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -4,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -3,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -2,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        -1,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        4,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 1874501036,
+    "name": "Rumbagh's Volcanic Crag Dropoff",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/MerchantingDropoff",
+    "icon_asset_name": "GeneratedIcons/Other/MerchantingDropoff",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 0,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Merchanting",
+    "rarity": [
+      0,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": true,
     "show_time_left": false,
     "on_destroy_yield_resource_chance": 1.0,
     "on_destroy_yield_resource_min_radius": 0,
@@ -132863,6 +143795,206 @@
       {}
     ],
     "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": false,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 2109440004,
+    "name": "Starlight Silkmoth Swarm",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 2.0,
+    "model_asset_name": "Resources/UnchartedSilkmoths",
+    "icon_asset_name": "GeneratedIcons/Other/SilkmothSwarm",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 100,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          3,
+          []
+        ]
+      ]
+    ],
+    "tier": 1,
+    "tag": "Starlight Tailoring Resource",
+    "rarity": [
+      1,
+      {}
+    ],
+    "compendium_entry": true,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": false,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 2109440005,
+    "name": "Depleted Starlight Silkmoth",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": false,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/DepletedResource",
+    "icon_asset_name": "Resources/DepletedResource",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 100,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          3,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Starlight Tailoring Resource",
+    "rarity": [
+      1,
+      {}
+    ],
+    "compendium_entry": false,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": false,
+    "show_time_left": false,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 2109440600,
+    "name": "Rumbagh's Lost Gift Shipment",
+    "description": "",
+    "flattenable": false,
+    "max_health": 1,
+    "ignore_damage": true,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/GoldenGiftOpened",
+    "icon_asset_name": "GeneratedIcons/Other/LostGift",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 0,
+    "spawn_priority": 1,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Seasonal Resource",
+    "rarity": [
+      1,
+      {}
+    ],
+    "compendium_entry": true,
+    "enemy_params_id": [],
+    "scheduled_respawn_time": 0.0,
+    "not_respawning": false,
+    "show_time_left": true,
+    "on_destroy_yield_resource_chance": 1.0,
+    "on_destroy_yield_resource_min_radius": 0,
+    "on_destroy_yield_resource_max_radius": 0,
+    "light_radius": 0,
+    "spawns_on_land": true,
+    "land_elevation_min": 0,
+    "land_elevation_max": 1000,
+    "spawns_in_water": false,
+    "water_depth_min": 0,
+    "water_depth_max": 1000,
+    "max_elevation_delta": 0,
+    "on_destroy_building_outcomes": [
+      1,
+      {}
+    ]
+  },
+  {
+    "id": 2109440603,
+    "name": "Unopened Shipment from Rumbagh",
+    "description": "",
+    "flattenable": false,
+    "max_health": 10,
+    "ignore_damage": false,
+    "despawn_time": 0.0,
+    "model_asset_name": "Resources/GoldenGift",
+    "icon_asset_name": "GeneratedIcons/Other/LostGift",
+    "on_destroy_yield": [],
+    "on_destroy_yield_resource_id": 2109440600,
+    "spawn_priority": 1,
+    "footprint": [
+      [
+        0,
+        0,
+        [
+          0,
+          []
+        ]
+      ]
+    ],
+    "tier": -1,
+    "tag": "Seasonal Resource",
+    "rarity": [
+      1,
+      {}
+    ],
+    "compendium_entry": true,
     "enemy_params_id": [],
     "scheduled_respawn_time": 0.0,
     "not_respawning": false,

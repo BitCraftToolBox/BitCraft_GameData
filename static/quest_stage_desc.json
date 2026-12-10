@@ -421,6 +421,12 @@
     "completion_conditions": []
   },
   {
+    "id": 119305922,
+    "chain_desc_id": 1170458660,
+    "name": "Talk to Alesi",
+    "completion_conditions": []
+  },
+  {
     "id": 119934780,
     "chain_desc_id": 1061764958,
     "name": "Ramparte First Dialogue - Wasp Task Unlock",
@@ -1315,6 +1321,12 @@
     "completion_conditions": []
   },
   {
+    "id": 308401362,
+    "chain_desc_id": 1170458660,
+    "name": "Alesi Explains Winter Care",
+    "completion_conditions": []
+  },
+  {
     "id": 311018958,
     "chain_desc_id": 1619095603,
     "name": "First Alesi Dialogue - Level 50 Taming Exp Quest",
@@ -1990,6 +2002,12 @@
         ]
       ]
     ]
+  },
+  {
+    "id": 448412850,
+    "chain_desc_id": 1807447173,
+    "name": "RewardDialogue",
+    "completion_conditions": []
   },
   {
     "id": 449463223,
@@ -2683,6 +2701,67 @@
     "completion_conditions": []
   },
   {
+    "id": 606592623,
+    "chain_desc_id": 1170458660,
+    "name": "Deliver Cloth and Energy",
+    "completion_conditions": [
+      [
+        1,
+        [
+          [
+            579543248,
+            2,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          true
+        ]
+      ],
+      [
+        1,
+        [
+          [
+            3090002,
+            25,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          true
+        ]
+      ],
+      [
+        1,
+        [
+          [
+            828972621,
+            50,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          true
+        ]
+      ]
+    ]
+  },
+  {
     "id": 612584283,
     "chain_desc_id": 1817111515,
     "name": "Find A Quarry",
@@ -2780,6 +2859,12 @@
     "completion_conditions": []
   },
   {
+    "id": 644979894,
+    "chain_desc_id": 1807447173,
+    "name": "ReturnToRumbagh",
+    "completion_conditions": []
+  },
+  {
     "id": 645764707,
     "chain_desc_id": 1,
     "name": "Craft Tool Bundle Dialogue",
@@ -2801,6 +2886,12 @@
     "id": 653790053,
     "chain_desc_id": 423972432,
     "name": "Brico First Dialogue - Level 60 Construction Experience Quest",
+    "completion_conditions": []
+  },
+  {
+    "id": 654379376,
+    "chain_desc_id": 1807447173,
+    "name": "ReachSafeMeadowsDropoff",
     "completion_conditions": []
   },
   {
@@ -2936,6 +3027,12 @@
         ]
       ]
     ]
+  },
+  {
+    "id": 685623264,
+    "chain_desc_id": 1605800998,
+    "name": "HexiteRequestDialogue",
+    "completion_conditions": []
   },
   {
     "id": 689044573,
@@ -3393,6 +3490,12 @@
     "completion_conditions": []
   },
   {
+    "id": 746784253,
+    "chain_desc_id": 1807447173,
+    "name": "CollectSafeMeadowsShipment",
+    "completion_conditions": []
+  },
+  {
     "id": 747126413,
     "chain_desc_id": 976217825,
     "name": "Wisp Tells you to go to temple 1",
@@ -3409,6 +3512,49 @@
     "chain_desc_id": 557763216,
     "name": "Meet Heimlich",
     "completion_conditions": []
+  },
+  {
+    "id": 749680852,
+    "chain_desc_id": 1170458660,
+    "name": "Gather Blanket Filling",
+    "completion_conditions": [
+      [
+        1,
+        [
+          [
+            1370979976,
+            10,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          false
+        ]
+      ],
+      [
+        1,
+        [
+          [
+            1257541511,
+            10,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          false
+        ]
+      ]
+    ]
   },
   {
     "id": 752077466,
@@ -3432,6 +3578,12 @@
     "id": 775231482,
     "chain_desc_id": 333616920,
     "name": "Buy Temple Location Scroll Dialogue",
+    "completion_conditions": []
+  },
+  {
+    "id": 775969804,
+    "chain_desc_id": 1807447173,
+    "name": "CollectCalmForestShipment",
     "completion_conditions": []
   },
   {
@@ -3717,6 +3869,12 @@
     "completion_conditions": []
   },
   {
+    "id": 849637379,
+    "chain_desc_id": 1170458660,
+    "name": "Alesi Thanks for Winter Supplies",
+    "completion_conditions": []
+  },
+  {
     "id": 851611819,
     "chain_desc_id": 1061764958,
     "name": "Final Dialogue Ramparte - Wasp Task Unlock",
@@ -3838,10 +3996,96 @@
     "completion_conditions": []
   },
   {
+    "id": 882787955,
+    "chain_desc_id": 1170458660,
+    "name": "Gather Cloth and Energy",
+    "completion_conditions": [
+      [
+        1,
+        [
+          [
+            579543248,
+            2,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          false
+        ]
+      ],
+      [
+        1,
+        [
+          [
+            3090002,
+            25,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          false
+        ]
+      ],
+      [
+        1,
+        [
+          [
+            828972621,
+            50,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          false
+        ]
+      ]
+    ]
+  },
+  {
     "id": 884463020,
     "chain_desc_id": 2053821083,
     "name": "Rumbagh Dialogue - Uneven Horn Followup",
     "completion_conditions": []
+  },
+  {
+    "id": 886430260,
+    "chain_desc_id": 1605800998,
+    "name": "DeliverHexiteEnergy",
+    "completion_conditions": [
+      [
+        1,
+        [
+          [
+            828972621,
+            50,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          true
+        ]
+      ]
+    ]
   },
   {
     "id": 887019099,
@@ -4882,6 +5126,67 @@
     "completion_conditions": []
   },
   {
+    "id": 1100978752,
+    "chain_desc_id": 1605800998,
+    "name": "GatherCrops",
+    "completion_conditions": [
+      [
+        1,
+        [
+          [
+            1100010,
+            120,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          false
+        ]
+      ],
+      [
+        1,
+        [
+          [
+            1100007,
+            600,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          false
+        ]
+      ],
+      [
+        1,
+        [
+          [
+            1100017,
+            75,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          false
+        ]
+      ]
+    ]
+  },
+  {
     "id": 1103571840,
     "chain_desc_id": 1544479269,
     "name": "Alesi Final Dialogue - Deer II Unlock",
@@ -5787,6 +6092,12 @@
     "id": 1308503831,
     "chain_desc_id": 1843874604,
     "name": "First Return to Svim - First Skiff Upgrade",
+    "completion_conditions": []
+  },
+  {
+    "id": 1313800914,
+    "chain_desc_id": 1807447173,
+    "name": "ReachCalmForestDropoff",
     "completion_conditions": []
   },
   {
@@ -6724,6 +7035,49 @@
     "completion_conditions": []
   },
   {
+    "id": 1481014621,
+    "chain_desc_id": 1170458660,
+    "name": "Deliver Blanket Filling",
+    "completion_conditions": [
+      [
+        1,
+        [
+          [
+            1370979976,
+            10,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          true
+        ]
+      ],
+      [
+        1,
+        [
+          [
+            1257541511,
+            10,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          true
+        ]
+      ]
+    ]
+  },
+  {
     "id": 1482558529,
     "chain_desc_id": 1699433943,
     "name": "Wisp Says Goodbye",
@@ -6831,6 +7185,67 @@
     "chain_desc_id": 1905626394,
     "name": "Ramparte Says Well Done",
     "completion_conditions": []
+  },
+  {
+    "id": 1513377083,
+    "chain_desc_id": 1605800998,
+    "name": "DeliverCrops",
+    "completion_conditions": [
+      [
+        1,
+        [
+          [
+            1100010,
+            120,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          true
+        ]
+      ],
+      [
+        1,
+        [
+          [
+            1100007,
+            600,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          true
+        ]
+      ],
+      [
+        1,
+        [
+          [
+            1100017,
+            75,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          true
+        ]
+      ]
+    ]
   },
   {
     "id": 1514610463,
@@ -7272,6 +7687,12 @@
     "completion_conditions": []
   },
   {
+    "id": 1606411443,
+    "chain_desc_id": 1807447173,
+    "name": "TalkToRumbagh",
+    "completion_conditions": []
+  },
+  {
     "id": 1606854234,
     "chain_desc_id": 1842217612,
     "name": "Make Molten Quest",
@@ -7379,6 +7800,12 @@
     "id": 1616648468,
     "chain_desc_id": 777210451,
     "name": "Brico Final Dialogue",
+    "completion_conditions": []
+  },
+  {
+    "id": 1616729327,
+    "chain_desc_id": 1605800998,
+    "name": "HarvestCompleteDialogue",
     "completion_conditions": []
   },
   {
@@ -8018,6 +8445,12 @@
     "completion_conditions": []
   },
   {
+    "id": 1772419880,
+    "chain_desc_id": 1807447173,
+    "name": "WispAtSafeMeadowsDropoff",
+    "completion_conditions": []
+  },
+  {
     "id": 1772963541,
     "chain_desc_id": 668416359,
     "name": "Heimlich First Dialogue - Level 90 Cooking Exp Quest",
@@ -8223,6 +8656,31 @@
     "completion_conditions": []
   },
   {
+    "id": 1811696391,
+    "chain_desc_id": 1605800998,
+    "name": "GatherHexiteEnergy",
+    "completion_conditions": [
+      [
+        1,
+        [
+          [
+            828972621,
+            50,
+            [
+              0,
+              []
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          false
+        ]
+      ]
+    ]
+  },
+  {
     "id": 1814540983,
     "chain_desc_id": 2030167828,
     "name": "Catch Runaway Fish",
@@ -8361,6 +8819,12 @@
     "completion_conditions": []
   },
   {
+    "id": 1865198744,
+    "chain_desc_id": 1605800998,
+    "name": "HarvestRequestDialogue",
+    "completion_conditions": []
+  },
+  {
     "id": 1865476664,
     "chain_desc_id": 1463250815,
     "name": "Twins First Dialogue - Feline Mask Unlock",
@@ -8445,6 +8909,12 @@
         ]
       ]
     ]
+  },
+  {
+    "id": 1878442785,
+    "chain_desc_id": 1605800998,
+    "name": "TalkToHeimlich",
+    "completion_conditions": []
   },
   {
     "id": 1881746948,
@@ -8611,6 +9081,12 @@
     "completion_conditions": []
   },
   {
+    "id": 1916812215,
+    "chain_desc_id": 1807447173,
+    "name": "WispAtCalmForestDropoff",
+    "completion_conditions": []
+  },
+  {
     "id": 1916951523,
     "chain_desc_id": 134027433,
     "name": "Wisp Explains Wind",
@@ -8723,6 +9199,12 @@
     "id": 1943914913,
     "chain_desc_id": 1061764958,
     "name": "Talk to Ramparte - Wasp Task Unlock",
+    "completion_conditions": []
+  },
+  {
+    "id": 1946258674,
+    "chain_desc_id": 1807447173,
+    "name": "ExplainTradeNetwork",
     "completion_conditions": []
   },
   {
@@ -8873,6 +9355,12 @@
     "id": 2012270438,
     "chain_desc_id": 1699433943,
     "name": "Go to Rumbagh Quest",
+    "completion_conditions": []
+  },
+  {
+    "id": 2013213170,
+    "chain_desc_id": 1170458660,
+    "name": "Alesi Explains Blankets and Warmers",
     "completion_conditions": []
   },
   {
